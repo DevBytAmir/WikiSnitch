@@ -19,3 +19,6 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Python project with uv, Makefile targets, a MariaDB 12.3 container and an environment
   template. Database, embedding and vector search settings live in `.env`, not in the code;
   `make setup` creates it from `.env.example`.
+- Continuous integration on GitHub: every pull request and every push to `main` sets up the
+  project with `make setup` (the same `.env.example` and database container as a laptop), runs
+  lint and the Python tests, and typechecks, tests and builds the web app.
