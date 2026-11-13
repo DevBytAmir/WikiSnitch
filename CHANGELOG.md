@@ -11,3 +11,5 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - MIT licence, ignore rules for secrets, data files, caches and build output, and the
   Python 3.12 version pin.
+- Scripts that measure the datasets (versions per article, distinct paragraphs, overlap
+  between languages, paragraph sizes) and so size the embedding job, with how to run them.
