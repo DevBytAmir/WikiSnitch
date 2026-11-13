@@ -22,3 +22,5 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Continuous integration on GitHub: every pull request and every push to `main` sets up the
   project with `make setup` (the same `.env.example` and database container as a laptop), runs
   lint and the Python tests, and typechecks, tests and builds the web app.
+- MariaDB schema: system-versioned `paragraph` and `article_history` tables, a cosine vector
+  index on `text_vector`, and tables for signals, coverage gaps and cached answers.
