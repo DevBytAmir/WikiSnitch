@@ -16,3 +16,6 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Web app project (React, TypeScript, Vite) with a typed client for every endpoint of the API, and
   a fixture mode that serves real exported responses from `web/fixtures`, so the interface can be
   built and tested without the API running.
+- Python project with uv, Makefile targets, a MariaDB 12.3 container and an environment
+  template. Database, embedding and vector search settings live in `.env`, not in the code;
+  `make setup` creates it from `.env.example`.
