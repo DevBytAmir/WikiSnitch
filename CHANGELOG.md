@@ -49,6 +49,9 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Threshold calibration: a script makes a sheet of paragraph pairs for a person to label (same,
   related, different), and another chooses the cut-offs with the best F1 score, refusing to
   calibrate from fewer than 40 labels and keeping the other thresholds.
+- Review queue: the paragraphs of an article ordered by how much they need an editor's attention
+  (changed recently, disputed, unsourced, at odds with another language), with the reasons, and
+  the paragraphs of other languages that nothing in the Finnish article covers.
 
 ### Fixed
 
