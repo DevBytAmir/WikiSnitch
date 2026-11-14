@@ -39,6 +39,7 @@ class Settings:
     embed_model: str
     embed_dimensions: int
     data_dir: Path
+    web_origin: str
     embed_api_key: str = dc_field(default="", repr=False)
     llm_ask_base_url: str = ""
     llm_ask_model: str = ""
