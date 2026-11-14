@@ -7,6 +7,13 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Cross-language comparison: for a paragraph, the closest paragraphs in the English and Swedish
+  (and Finnish) articles on the same topic, classified as the same claim, related or not found
+  by calibrated thresholds, a comparison of the numbers when the claim is the same, and an
+  optional short verdict from the answer model that is cached and validated.
+
 ## [0.4.0] - 2026-11-14
 
 ### Added
