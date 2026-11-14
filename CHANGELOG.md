@@ -7,6 +7,13 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- A sheet of 60 labelled paragraph pairs (4 same, 17 related, 39 different) and the thresholds
+  calibrated from it: same claim from a similarity of 0.662, related from 0.439. The file also
+  holds the lowest similarity at which *Ask* answers (0.522) and the similarity below which a
+  change counts as a change of meaning (0.9).
+
 ## [0.3.0] - 2026-11-14
 
 ### Added
