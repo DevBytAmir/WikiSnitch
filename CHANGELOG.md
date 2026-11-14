@@ -46,6 +46,9 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Paragraph history: every state of a paragraph with its author, comment and link to the exact
   revision, a word-level diff against the last live state, the type of each change, how far the
   meaning moved, and which states were undone.
+- Threshold calibration: a script makes a sheet of paragraph pairs for a person to label (same,
+  related, different), and another chooses the cut-offs with the best F1 score, refusing to
+  calibrate from fewer than 40 labels and keeping the other thresholds.
 
 ### Fixed
 
