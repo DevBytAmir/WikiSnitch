@@ -52,6 +52,10 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Review queue: the paragraphs of an article ordered by how much they need an editor's attention
   (changed recently, disputed, unsourced, at odds with another language), with the reasons, and
   the paragraphs of other languages that nothing in the Finnish article covers.
+- Interface foundations: light and dark theme that follows the system, word-level comparison of
+  two versions, CSV download, the sampling of an article at many dates that the time machine
+  needs, and shared parts (icons, labels, trust badges with their rules, word diff, drift
+  chart, loading and error states).
 
 ### Fixed
 
