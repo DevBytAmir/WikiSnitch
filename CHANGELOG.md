@@ -47,6 +47,11 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   revision, a word-level diff against the last live state, the type of each change, how far the
   meaning moved, and which states were undone.
 
+### Fixed
+
+- The history load runs on Windows: `tzdata` is now a dependency, because pyarrow cannot read
+  the time-zoned timestamps of dataset M without it.
+
 ## [0.2.0] - 2026-11-14
 
 ### Added
