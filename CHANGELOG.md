@@ -76,6 +76,10 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   numbered citations, each with its trust badge and a link to the article version. Without a
   model the closest passages are shown, and when nothing is close enough it says so. With a past
   date it shows what changed in the evidence between then and today.
+- Ask: a question in any language is matched against the paragraph vectors and answered with
+  cited passages, each with its trust badge. Below the similarity cut-off the model is not
+  called. A past date answers from Wikipedia as it stood then. Without a model, or if it fails,
+  the passages are shown instead.
 
 ### Fixed
 
