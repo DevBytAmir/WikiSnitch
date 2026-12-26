@@ -17,6 +17,10 @@ Ask a question and get an answer cited to paragraphs, each with a trust badge.
 [![TypeScript](https://img.shields.io/badge/TypeScript-React%20%2B%20Vite-3178c6?style=for-the-badge&labelColor=202122&logo=typescript&logoColor=white)](web/package.json)
 [![Junction 2026](https://img.shields.io/badge/Junction-2026-72777d?style=for-the-badge&labelColor=202122)](#credits-and-licensing)
 
+<img src="media/tour.gif" width="800" alt="WikiSnitch on the Finnish Civil War article: the article list, its edit history playing in the time machine, one paragraph through time and across languages, a question answered with cited paragraphs, and the review queue">
+
+<sub>The web app running on the full dataset, sped up 1.5×.</sub>
+
 </div>
 
 ---
@@ -24,17 +28,18 @@ Ask a question and get an answer cited to paragraphs, each with a trust badge.
 ## Table of Contents
 
 1. [What it does](#what-it-does)
-2. [How it uses MariaDB](#how-it-uses-mariadb)
-3. [The data](#the-data)
-4. [Retrieval benchmark](#retrieval-benchmark)
-5. [Quick start](#quick-start)
-6. [Configuration](#configuration)
-7. [Embedding on another machine](#embedding-on-another-machine)
-8. [API](#api)
-9. [Project structure](#project-structure)
-10. [Testing](#testing)
-11. [Releases](#releases)
-12. [Credits and licensing](#credits-and-licensing)
+2. [Screenshots](#screenshots)
+3. [How it uses MariaDB](#how-it-uses-mariadb)
+4. [The data](#the-data)
+5. [Retrieval benchmark](#retrieval-benchmark)
+6. [Quick start](#quick-start)
+7. [Configuration](#configuration)
+8. [Embedding on another machine](#embedding-on-another-machine)
+9. [API](#api)
+10. [Project structure](#project-structure)
+11. [Testing](#testing)
+12. [Releases](#releases)
+13. [Credits and licensing](#credits-and-licensing)
 
 ## What it does
 
@@ -59,6 +64,37 @@ paragraph.
 - **Show SQL** on every screen: the exact MariaDB statements behind what you see.
 
 Similarity measures meaning, not truth. WikiSnitch never claims which of two texts is right.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td colspan="2">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="media/screens/time-machine-dark.png"><img src="media/screens/time-machine-light.png" width="880" alt="The Finnish Civil War article with 3,357 versions since 2003: the time machine with play controls, a chart of the article's length over 23 years with its turning points, and the story of the page as moments"></picture><br>
+      <sub>The time machine: an article's whole history as a chart, with its turning points as moments.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="media/screens/paragraph-history-dark.png"><img src="media/screens/paragraph-history-light.png" width="430" alt="A paragraph with its rewording since December 2025 marked word by word, and its panel: stable since 2014, one undone edit, its first and last substantive change, and how far its meaning moved in each version"></picture><br>
+      <sub>One paragraph through time, with its badge and the reasons for it.</sub>
+    </td>
+    <td width="50%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="media/screens/across-languages-dark.png"><img src="media/screens/across-languages-light.png" width="430" alt="The same paragraph next to the closest paragraph of the English article, with how close their meaning is"></picture><br>
+      <sub>The same claim in the English article.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="media/screens/ask-dark.png"><img src="media/screens/ask-light.png" width="430" alt="Ask: the question When was Mannerheim born? answered as Mannerheim was born on 4 June 1867, cited to four paragraphs, each with its badge"></picture><br>
+      <sub>An answer cited to paragraphs, each with its trust badge.</sub>
+    </td>
+    <td width="50%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="media/screens/review-dark.png"><img src="media/screens/review-light.png" width="430" alt="The review queue for editors: paragraphs that changed recently, have no citation or disagree with the English article on numbers"></picture><br>
+      <sub>The review queue for editors.</sub>
+    </td>
+  </tr>
+</table>
 
 ## How it uses MariaDB
 

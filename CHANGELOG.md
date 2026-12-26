@@ -16,6 +16,7 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   visitor over the limit gets a 429 answer with the number of seconds to wait. The visitor is
   identified behind the web server by the forwarded address, which is trusted only from the
   same machine.
+- A recording of the web app and light and dark screenshots of its main screens in the README.
 
 ### Fixed
 
