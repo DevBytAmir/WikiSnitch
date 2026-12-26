@@ -17,6 +17,12 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   identified behind the web server by the forwarded address, which is trusted only from the
   same machine.
 
+### Fixed
+
+- Text from Wikipedia shows HTML entities as the characters they stand for, so a paragraph reads
+  "40 000 miestä" instead of "40&nbsp;000 miestä". "Show SQL" still shows the statements as
+  written.
+
 ## [0.6.0] - 2026-11-14
 
 ### Added

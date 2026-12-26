@@ -42,6 +42,13 @@ describe("fixture mode", () => {
 describe("network mode", () => {
   beforeEach(() => vi.stubEnv("VITE_FIXTURES", ""));
 
+  test("entities in text are decoded and SQL is kept as written", async () => {
+    mockFetch(200, { articles: [{ title: "Sota 1&nbsp;918" }], sql: [{ label: "list", statement: "SELECT '&amp;'" }] });
+    const list = await api.articles();
+    expect(list.articles[0].title).toBe("Sota 1\u00a0918");
+    expect(lastSql).toEqual([{ label: "list", statement: "SELECT '&amp;'" }]);
+  });
+
   test("error body becomes ApiFailure", async () => {
     mockFetch(404, { error: { code: "not_found", message: "No article." } });
     await expect(api.article("fi", 1)).rejects.toMatchObject({ status: 404, code: "not_found" });

@@ -1,3 +1,4 @@
+import { decodeResponse } from "../lib/entities";
 import { fixtureFor, type FixtureRequest } from "./fixtures";
 import type {
   ArticleList,
@@ -130,7 +131,8 @@ async function call<T>(
 ): Promise<T> {
   const search = new URLSearchParams();
   for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== "") search.set(k, v);
-  const body = fixtureMode() ? await fromFixture({ path, params: search, body: post }) : await fromNetwork(path, search, post);
+  const raw = fixtureMode() ? await fromFixture({ path, params: search, body: post }) : await fromNetwork(path, search, post);
+  const body = decodeResponse(raw);
   // Background requests stay out of "Show SQL", which shows the query behind what the user asked for.
   if (!quiet) record(body);
   return body as T;
