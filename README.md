@@ -267,6 +267,7 @@ each is in [`CHANGELOG.md`](CHANGELOG.md), and on the [releases page](https://gi
 
 | Version | Adds |
 |:---:|:---|
+| `0.7.0` | The README, a limit on questions per visitor and Wikipedia text without HTML entities |
 | `0.6.0` | The web app and CI |
 | `0.5.0` | Threshold calibration and the retrieval benchmark |
 | `0.4.0` | The HTTP API |

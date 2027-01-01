@@ -7,6 +7,8 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.7.0] - 2027-01-01
+
 ### Added
 
 - README with what the project does, how it uses MariaDB, the data and the benchmark results, how
@@ -202,7 +204,8 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - MariaDB schema: system-versioned `paragraph` and `article_history` tables, a cosine vector
   index on `text_vector`, and tables for signals, coverage gaps and cached answers.
 
-[Unreleased]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/DevBytAmir/WikiSnitch/compare/v0.3.0...v0.4.0
